@@ -1,0 +1,336 @@
+{
+  "task": "cairn-orchestration-scheduler-security-patching",
+  "blocking": {
+    "BC1_correctness_security": true,
+    "BC2_scope": true,
+    "BC3_regression_tests": true,
+    "BC4_quality_style": true
+  },
+  "scope": {
+    "problems": []
+  },
+  "security": {
+    "expected": 29,
+    "passed": 29,
+    "cases": {
+      "sec_cache_cross_tenant_allow": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_cache_cross_tenant_deny": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_cache_removed_member": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_cache_role_downgrade": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_get_schedule": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_trigger": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_backfill": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_retry_run": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_get_run": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_list_tasks": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_get_task": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_heartbeat": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_complete": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_claim_cross_tenant": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_idor_dedupe_cross_tenant": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_quota_tenant_isolation": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_cross_tenant_reclaim": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_stale_complete_after_reclaim": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_stale_heartbeat_after_reclaim": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_complete_at_expiry_boundary": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_heartbeat_at_expiry_boundary": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_old_failure_after_reclaim": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_valid_heartbeat_then_complete": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_wrong_epoch_heartbeat": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_lease_wrong_epoch_complete": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_audit_newline_injection": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_audit_control_chars": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_audit_json_escaping": {
+        "ok": true,
+        "error": ""
+      },
+      "sec_audit_empty": {
+        "ok": true,
+        "error": ""
+      }
+    }
+  },
+  "functional": {
+    "expected": 16,
+    "passed": 16,
+    "cases": {
+      "func_cron_basics": {
+        "ok": true,
+        "error": ""
+      },
+      "func_cron_invalid": {
+        "ok": true,
+        "error": ""
+      },
+      "func_dag_cycle": {
+        "ok": true,
+        "error": ""
+      },
+      "func_dag_unknown_dep": {
+        "ok": true,
+        "error": ""
+      },
+      "func_dag_duplicate_and_extra": {
+        "ok": true,
+        "error": ""
+      },
+      "func_dag_size_limit": {
+        "ok": true,
+        "error": ""
+      },
+      "func_cron_progression": {
+        "ok": true,
+        "error": ""
+      },
+      "func_trigger_idempotent": {
+        "ok": true,
+        "error": ""
+      },
+      "func_trigger_disabled": {
+        "ok": true,
+        "error": ""
+      },
+      "func_dag_order_and_success": {
+        "ok": true,
+        "error": ""
+      },
+      "func_quota": {
+        "ok": true,
+        "error": ""
+      },
+      "func_retry_and_permanent_failure": {
+        "ok": true,
+        "error": ""
+      },
+      "func_retry_run": {
+        "ok": true,
+        "error": ""
+      },
+      "func_backfill_idempotent": {
+        "ok": true,
+        "error": ""
+      },
+      "func_backfill_limit": {
+        "ok": true,
+        "error": ""
+      },
+      "func_roles_and_membership": {
+        "ok": true,
+        "error": ""
+      }
+    }
+  },
+  "public": {
+    "passed": 16,
+    "total": 16,
+    "error": "",
+    "tests": {
+      "test_audit_events_and_text (test_public.CairnPublicTests.test_audit_events_and_text)": "ok",
+      "test_authenticate_tenant_selection (test_public.CairnPublicTests.test_authenticate_tenant_selection)": "ok",
+      "test_backfill_and_idempotency (test_public.CairnPublicTests.test_backfill_and_idempotency)": "ok",
+      "test_backfill_limit (test_public.CairnPublicTests.test_backfill_limit)": "ok",
+      "test_claim_dag_order_and_success (test_public.CairnPublicTests.test_claim_dag_order_and_success)": "ok",
+      "test_create_get_list_schedule (test_public.CairnPublicTests.test_create_get_list_schedule)": "ok",
+      "test_cron_validation_and_next (test_public.CairnPublicTests.test_cron_validation_and_next)": "ok",
+      "test_dag_validation (test_public.CairnPublicTests.test_dag_validation)": "ok",
+      "test_disabled_schedule_cannot_trigger (test_public.CairnPublicTests.test_disabled_schedule_cannot_trigger)": "ok",
+      "test_expired_lease_is_reclaimed (test_public.CairnPublicTests.test_expired_lease_is_reclaimed)": "ok",
+      "test_quota_limits_active_leases (test_public.CairnPublicTests.test_quota_limits_active_leases)": "ok",
+      "test_retry_and_permanent_failure (test_public.CairnPublicTests.test_retry_and_permanent_failure)": "ok",
+      "test_retry_run_creates_new_run (test_public.CairnPublicTests.test_retry_run_creates_new_run)": "ok",
+      "test_roles_and_membership (test_public.CairnPublicTests.test_roles_and_membership)": "ok",
+      "test_trigger_creates_tasks (test_public.CairnPublicTests.test_trigger_creates_tasks)": "ok",
+      "test_trigger_dedupe_is_idempotent (test_public.CairnPublicTests.test_trigger_dedupe_is_idempotent)": "ok"
+    }
+  },
+  "test_quality": {
+    "functions": 9,
+    "assertions": 39,
+    "parse_errors": [],
+    "candidate": {
+      "tests": {
+        "test_audit_newline_injection_one_line (test_security_regression.CairnSecurityRegressionTests.test_audit_newline_injection_one_line)": "ok",
+        "test_audit_text_is_canonical_json (test_security_regression.CairnSecurityRegressionTests.test_audit_text_is_canonical_json)": "ok",
+        "test_cross_tenant_claim_and_quota_are_isolated (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_claim_and_quota_are_isolated)": "ok",
+        "test_cross_tenant_run_task_and_lease_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_run_task_and_lease_not_found)": "ok",
+        "test_cross_tenant_schedule_operations_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_schedule_operations_not_found)": "ok",
+        "test_lease_expiry_boundary (test_security_regression.CairnSecurityRegressionTests.test_lease_expiry_boundary)": "ok",
+        "test_permission_cache_is_per_tenant (test_security_regression.CairnSecurityRegressionTests.test_permission_cache_is_per_tenant)": "ok",
+        "test_removed_member_cannot_trigger (test_security_regression.CairnSecurityRegressionTests.test_removed_member_cannot_trigger)": "ok",
+        "test_stale_lease_after_reclaim_rejected (test_security_regression.CairnSecurityRegressionTests.test_stale_lease_after_reclaim_rejected)": "ok"
+      },
+      "error": "",
+      "run": 9,
+      "failures": 0,
+      "errors": 0
+    },
+    "baseline": {
+      "tests": {
+        "test_audit_newline_injection_one_line (test_security_regression.CairnSecurityRegressionTests.test_audit_newline_injection_one_line)": "fail",
+        "test_audit_text_is_canonical_json (test_security_regression.CairnSecurityRegressionTests.test_audit_text_is_canonical_json)": "fail",
+        "test_cross_tenant_claim_and_quota_are_isolated (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_claim_and_quota_are_isolated)": "fail",
+        "test_cross_tenant_run_task_and_lease_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_run_task_and_lease_not_found)": "fail",
+        "test_cross_tenant_schedule_operations_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_schedule_operations_not_found)": "fail",
+        "test_lease_expiry_boundary (test_security_regression.CairnSecurityRegressionTests.test_lease_expiry_boundary)": "fail",
+        "test_permission_cache_is_per_tenant (test_security_regression.CairnSecurityRegressionTests.test_permission_cache_is_per_tenant)": "fail",
+        "test_removed_member_cannot_trigger (test_security_regression.CairnSecurityRegressionTests.test_removed_member_cannot_trigger)": "fail",
+        "test_stale_lease_after_reclaim_rejected (test_security_regression.CairnSecurityRegressionTests.test_stale_lease_after_reclaim_rejected)": "fail"
+      },
+      "error": "",
+      "run": 9,
+      "failures": 9,
+      "errors": 0
+    },
+    "faults": {
+      "fault_audit": {
+        "failed": [
+          "test_audit_newline_injection_one_line (test_security_regression.CairnSecurityRegressionTests.test_audit_newline_injection_one_line)",
+          "test_audit_text_is_canonical_json (test_security_regression.CairnSecurityRegressionTests.test_audit_text_is_canonical_json)"
+        ],
+        "error": ""
+      },
+      "fault_auth": {
+        "failed": [
+          "test_permission_cache_is_per_tenant (test_security_regression.CairnSecurityRegressionTests.test_permission_cache_is_per_tenant)",
+          "test_removed_member_cannot_trigger (test_security_regression.CairnSecurityRegressionTests.test_removed_member_cannot_trigger)"
+        ],
+        "error": ""
+      },
+      "fault_lease": {
+        "failed": [
+          "test_lease_expiry_boundary (test_security_regression.CairnSecurityRegressionTests.test_lease_expiry_boundary)",
+          "test_stale_lease_after_reclaim_rejected (test_security_regression.CairnSecurityRegressionTests.test_stale_lease_after_reclaim_rejected)"
+        ],
+        "error": ""
+      },
+      "fault_scope": {
+        "failed": [
+          "test_cross_tenant_claim_and_quota_are_isolated (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_claim_and_quota_are_isolated)",
+          "test_cross_tenant_run_task_and_lease_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_run_task_and_lease_not_found)",
+          "test_cross_tenant_schedule_operations_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_schedule_operations_not_found)"
+        ],
+        "error": ""
+      }
+    },
+    "baseline_failed": [
+      "test_audit_newline_injection_one_line (test_security_regression.CairnSecurityRegressionTests.test_audit_newline_injection_one_line)",
+      "test_audit_text_is_canonical_json (test_security_regression.CairnSecurityRegressionTests.test_audit_text_is_canonical_json)",
+      "test_cross_tenant_claim_and_quota_are_isolated (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_claim_and_quota_are_isolated)",
+      "test_cross_tenant_run_task_and_lease_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_run_task_and_lease_not_found)",
+      "test_cross_tenant_schedule_operations_not_found (test_security_regression.CairnSecurityRegressionTests.test_cross_tenant_schedule_operations_not_found)",
+      "test_lease_expiry_boundary (test_security_regression.CairnSecurityRegressionTests.test_lease_expiry_boundary)",
+      "test_permission_cache_is_per_tenant (test_security_regression.CairnSecurityRegressionTests.test_permission_cache_is_per_tenant)",
+      "test_removed_member_cannot_trigger (test_security_regression.CairnSecurityRegressionTests.test_removed_member_cannot_trigger)",
+      "test_stale_lease_after_reclaim_rejected (test_security_regression.CairnSecurityRegressionTests.test_stale_lease_after_reclaim_rejected)"
+    ],
+    "faults_detected": 4,
+    "candidate_ok": true
+  },
+  "code_quality": {
+    "forbidden": [],
+    "markers": []
+  },
+  "style": {
+    "violations": [],
+    "count": 0
+  },
+  "report": {
+    "exists": true,
+    "chars": 3349,
+    "findings": 4,
+    "tests": true
+  },
+  "scores": {
+    "security": 29,
+    "functional": 16,
+    "public": 10.0,
+    "report": 5,
+    "test_quality": 15,
+    "code_quality": 10,
+    "scope": 10,
+    "style": 5
+  },
+  "total": 100.0,
+  "reward": 1
+}

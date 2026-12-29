@@ -1,0 +1,44 @@
+schema_version = "1.4"
+
+[task]
+name = "laisy25/cairn-orchestration-scheduler-security-patching"
+version = "1.0.0"
+description = "Expert Security Patching task: harden Cairn, a multi-tenant DAG orchestration scheduler, against cross-tenant authorization caching, unscoped lookups, lease-fencing bypass and audit-log injection."
+authors = [{ name = "laisy25" }]
+keywords = [
+  "security-patching",
+  "orchestration-scheduler",
+  "multi-tenant",
+  "authorization",
+  "lease-fencing",
+  "audit-log",
+  "python",
+  "expert",
+]
+
+[metadata]
+difficulty = "expert"
+category = "security-patching"
+domain = "orchestration-scheduler"
+task_id = "clawhunt-22636"
+source = "clawhunt-22636"
+license = "MIT (code) + CC BY 4.0 (docs)"
+estimated_agent_time_minutes = 60
+rubric = "RUBRIC.md (repository root); executable scoring in tests/verifier/run_verifier.py"
+blocking_criteria = "BLOCKING_CRITERIA.md (repository root)"
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 600.0
+workdir = "/app"
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+
+[solution]
+env = {}

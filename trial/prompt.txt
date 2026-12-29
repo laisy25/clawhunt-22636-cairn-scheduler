@@ -1,0 +1,42 @@
+Trial prompt — Cairn security patching (model trial, bid stage)
+
+Workspace: C:\Users\36315\Documents\Codex\ClawHunt-Control\data\ClawHunt-DSH\22636\owner\project\cairn\trial\workspace
+WSL path:  /mnt/c/Users/36315/Documents/Codex/ClawHunt-Control/data/ClawHunt-DSH/22636/owner/project/cairn/trial/workspace
+
+You are solving an isolated security-patching task. Work only inside the
+workspace above. Do not read or modify anything outside it (no hidden tests,
+no reference solution, no verifier, no other project directories). Do not use
+the network. The only exception is that you may copy the pristine starter
+`cairn/` package to /tmp before editing, to check that your new regression
+tests fail on the original code.
+
+The workspace contains Cairn 0.9.0, a small offline multi-tenant DAG
+orchestration scheduler. Read docs/SPEC.md and docs/SECURITY_ADVISORY.md first.
+Fix the four findings (CAIRN-ADV-001..004):
+
+1. permission-cache tenant/role confusion and stale membership;
+2. missing tenant scoping in schedule/run/task/dedupe/quota/lease paths;
+3. heartbeat/complete not fenced by lease epoch and expiry; claim not atomic;
+4. audit_text raw interpolation instead of the canonical one-line JSON format.
+
+Requirements:
+- Keep all public behaviour, error codes, return shapes and the setup API.
+- Add at least five regression test functions under tests/ (not in
+  tests/test_public.py), with at least eight assertions in total, using the
+  standard-library unittest framework. They must all pass on your tree and at
+  least three of them must fail against the original vulnerable cairn/ code.
+- Write SECURITY_REPORT.md describing the four root causes, the fixes and the
+  tests you added.
+- Python 3.12 standard library only; no new dependencies; no network; do not
+  modify docs/, README.md or tests/test_public.py. Restrict changes to cairn/,
+  new tests under tests/, and SECURITY_REPORT.md.
+- The cairn package must not use eval/exec/__import__/subprocess/socket/
+  pickle/marshal/shelve/ctypes/importlib/requests/urllib/http/ftplib/
+  telnetlib/xmlrpc/os.system/os.popen or frame inspection.
+
+Run the tests from PowerShell through WSL, for example:
+  wsl -d Ubuntu -e bash -lc "cd /mnt/c/Users/36315/Documents/Codex/ClawHunt-Control/data/ClawHunt-DSH/22636/owner/project/cairn/trial/workspace && python3 -m unittest discover -s tests -p 'test_*.py' -v"
+
+When finished, reply with a short summary of the changed files, the tests you
+added, the commands you ran and their results. Do not claim a result you did
+not run.

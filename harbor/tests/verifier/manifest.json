@@ -1,0 +1,19 @@
+{
+  "baseline_files": {
+    "README.md": "aba66ed276c4626c12704d8419211abea040fb68d8d2e1f4537341f695464323",
+    "cairn/__init__.py": "c70afced08c654ee949364f6df6b1a47b8970e06441c56bbe2a0327989d2540a",
+    "cairn/audit.py": "dc8126027de14dde3ff9943469bf844ec2b998fe562e0a7dd0808aaf0accb2c2",
+    "cairn/auth.py": "ceb4c47544cd0dd053ce420979531832cc46c981b6162ede2500ad5740374eb0",
+    "cairn/cron.py": "856e4ed31ff70d76a9543ae7d9425ed68b17836dc0351d1334bee58d6b7a8722",
+    "cairn/dag.py": "d492cd0e7ebe483331d56d2fe2fe8d301c523155c2701bbb55cbbbd43f182fa6",
+    "cairn/errors.py": "935456711cf6cc47aa443e39614b7c9d490faad8e82ab39b623c1c2face74ac3",
+    "cairn/models.py": "e26461ba8dfed2b576a5ea2bb91c64795e77e3c4e524ae333164f3777e9a3869",
+    "cairn/scheduler.py": "4f867da91f7e2965156f6661430d4d57cae29beac6b0b9f9baa6f19d44f162b6",
+    "cairn/service.py": "a38fb3e2a62d47b818cc7e86e697dcbf3df4ea24c3aac53235520ffbd620fce9",
+    "cairn/store.py": "7e67cbaa38e7387b0487ec37ee8b48de34ba61ee8514a823a0f637dd1b5006c5",
+    "cairn/workers.py": "1cca9cd6b3881f4ad2d0861b2f69614d12e0080eb219bb1e6ea4462f07e3998d",
+    "docs/SECURITY_ADVISORY.md": "a7d40f60af5b716dce53eec4db136aaabbedaa4ccff66ab548deb378362f038a",
+    "docs/SPEC.md": "66388d2da24db7c805b7a6147891e5cc54bbd9888e9da5b364300311939f5c30",
+    "tests/test_public.py": "fa0de20a72aba235400f5ea7ae06cbe15a6f0f1ed77294554c4639504e4f2a68"
+  }
+}
