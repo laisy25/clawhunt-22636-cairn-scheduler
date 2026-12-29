@@ -117,19 +117,23 @@ python3 harbor/tests/verifier/run_verifier.py \
 * RILL stream-processing security-patching task package (Harbor 1.4):
   <https://github.com/laisy25/clawhunt-23194-rill-security> — public
   security-patching package with oracle/nop evidence and a model trial;
-  cited for method only, different domain and no code reused.
+  cited for method and layout reference only; no domain code reused.
 * Vigil concurrency-runtime security-patching task:
   <https://github.com/laisy25/clawhunt-23180-vigil-runtime> — public
-  five-root-cause package with injected faults and a model trial; method
-  reference only.
+  five-root-cause package with injected faults and a model trial; method and
+  layout reference only.
 * Sable capability-sandbox security-patching task:
   <https://github.com/laisy25/clawhunt-22836-sable-sandbox> — public
-  compiler/interpreter security-patching package; method reference only.
+  compiler/interpreter security-patching package; method and layout reference
+  only.
 * TernVM performance-optimization task:
   <https://github.com/laisy25/clawhunt-23244-ternvm> — public Harbor task
-  with oracle/nop evidence and a model trial; method reference only.
+  with oracle/nop evidence and a model trial; method and layout reference
+  only.
 
 These are related public artefacts, not an acceptance record for this order.
+The Harbor layout and verifier/document structure adapt the team's earlier
+MIT-licensed packages; their domain code and tests are not reused.
 
 ## Limitations
 

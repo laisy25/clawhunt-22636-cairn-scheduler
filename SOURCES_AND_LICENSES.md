@@ -25,6 +25,14 @@ The CC BY 4.0 license on the prose likewise permits training, evaluation and
 derivative works with attribution.  No third-party permission is needed
 because no third-party material is included.
 
+The Harbor repository layout, the verifier orchestration pattern and the
+document structure are adapted from the team's earlier public MIT-licensed
+task packages (RILL #23194, Vigil #23180, Sable #22836).  Those packages are
+in different domains; no scheduler code, hidden case, regression test or
+domain prose from them is included.  The Cairn implementation, the hidden
+cases, the reference patch, the trial and the task text were written for
+this order.
+
 ## 2. Toolchain and infrastructure
 
 * Agent image: `python:3.12-slim-bookworm`, pinned by digest
