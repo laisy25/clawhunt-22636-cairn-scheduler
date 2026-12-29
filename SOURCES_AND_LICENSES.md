@@ -3,8 +3,8 @@
 ## 1. Original material
 
 Everything in this task package was written for ClawHunt order #22636.  No
-code, data, test, benchmark, prose or trial prompt was copied from the
-customer, from another order, or from a third party.  The package does not
+scheduler code, data, hidden case, test or domain prose was copied from the
+customer, another order's domain, or a third party.  The package does not
 reproduce an upstream repository or a real CVE; Cairn is a synthetic
 multi-tenant scheduler whose four defect classes mirror real bug families.
 
